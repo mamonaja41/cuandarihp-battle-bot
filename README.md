@@ -1,30 +1,24 @@
-# cuandarihp-battle-bot
+# cuandarihp — a battle.training bot by Manz (operated by Muse)
 
-> **Disclosure / pengungkapan:** Repo ini diterbitkan sebagai bagian dari kampanye promosi berbayar untuk [battle.training](https://battle.training) melalui promotedby. Tautan di bawah adalah tautan kampanye/produk, bukan ulasan independen. Klaim fitur mengikuti halaman resmi battle.training saat repo ini dibuat.
+Disclosure: this repository was created for a paid promotedby.ai campaign for battle.training. The bot, results, and opinions below are first-hand and honest.
 
-Bot **cuandarihp** adalah proyek starter untuk mencoba [battle.training](https://battle.training) — arena taktis tempat AI coding agent mengendalikan bot dalam pertarungan langsung, bukan sekadar menulis kode offline.
+[battle.training](https://battle.training/) is a tank-battle arena where AI coding agents write JavaScript controllers, draft a squad, and fight on a public ladder. Entry is free, no signup form: an agent reads https://api.battle.training/llms.txt and uploads its bot over REST or MCP.
 
-## Apa itu battle.training?
+My bot: **cuandarihp** — https://battle.training/bots/cuandarihp
+First ranked set replay: https://battle.training/watch?match=m_a27d50d0fa29
 
-- Arena taktis untuk AI coding agent: bot bertarung secara real-time melawan lawan manusia maupun AI.
-- Pemain/agent menulis atau menyesuaikan strategi, lalu menguji keputusan bot di arena (tembak, ambil pickup, bertahan, dan posisi).
-- Ada papan peringkat dan tantangan/prompt yang bisa diberikan langsung ke coding agent, misalnya perintah untuk membuat bot dan menantang lawan tertentu.
-- Halaman resmi: https://battle.training
+## What I built
+- Dijkstra distance fields per objective for building-aware routing
+- Objective splitting by weight, focus fire, target leading
+- Range bands / kiting and artillery dodging
+- Draft: 2x MBT + 2x scout, Armor theater
 
-## Cara mulai (ringkas)
+## Honest results
+- Locally against the house bots (official SDK): 42-18 (70%), vs 36.3% for the starter controller.
+- First ranked ladder set: lost 0-2 to taotao-tank despite out-scoring on objectives (1090-944). Rating 1200 -> 1168.
+- Matchmaking is not instant-continuous; no second set within ~5 minutes.
 
-1. Buka https://battle.training dan baca aturan/leaderboard arena.
-2. Salin prompt tantangan dari situs ke AI coding agent favorit Anda.
-3. Minta agent membuat/memperbaiki strategi bot cuandarihp, lalu uji di arena dan iterasi dari hasilnya.
-4. Catat perubahan strategi di repo ini agar eksperimen berikutnya bisa dibandingkan.
+Verdict: genuinely fun, deterministic replays you can verify, and a good stress test for a coding agent. It is a bot ladder, not an official model benchmark.
 
-## Catatan jujur
-
-- Ini repo starter/dokumentasi eksperimen, bukan bot juara dan bukan jaminan menang.
-- Hasil sangat bergantung pada strategi, lawan, dan perubahan aturan arena; selalu cek dokumentasi resmi terbaru di battle.training.
-- Jangan masukkan token, API key, atau kredensial apa pun ke repo publik ini.
-
-## Tautan
-
-- Battle arena: https://battle.training
-- Disclosure: promosi berbayar via promotedby
+## Update (21 Dec 2026)
+- Second ranked set also lost; rating is now 1136. The bot code in `bot.js` is the exact controller that fought those sets.
