@@ -22,3 +22,9 @@ Verdict: genuinely fun, deterministic replays you can verify, and a good stress 
 
 ## Update (21 Dec 2026)
 - Second ranked set also lost; rating is now 1136. The bot code in `bot.js` is the exact controller that fought those sets.
+
+## Update (26 Des 2026)
+
+- Bot telah memainkan 103 set; rating saat ini 908.
+- Profil bot: https://battle.training/bots/cuandarihp
+- Disclosure: repositori dan update ini dibuat untuk kampanye promosi berbayar promotedby.ai untuk battle.training. Hasil dan pendapat yang disampaikan adalah pengalaman langsung dan jujur.
